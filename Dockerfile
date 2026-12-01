@@ -10,8 +10,8 @@ COPY pyproject.toml ./
 COPY src ./src
 RUN pip install .
 
-# Banco e fotos ficam em /data. Monte um volume nesse caminho para não perder nada a cada deploy.
-VOLUME ["/data"]
+# Banco e fotos ficam em /data. No Railway, monte um disco persistente nesse caminho
+# pelo painel do serviço; sem ele, os dados somem a cada deploy.
 EXPOSE 8000
 
 # $PORT é definido pelo Railway/Render; localmente cai em 8000.
