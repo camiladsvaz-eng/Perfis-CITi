@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perfis CITi</title>
+  <meta name="description" content="Banco de perfis do CITi: suba a planilha de membros e consulte cada pessoa.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#030504">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="/static/fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts.css">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0L8 8m4-4l4 4M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a1 1 0 001 1h8a1 1 0 001-1l1-12M9 7V4h6v3"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-table" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 10h17M9.5 10v9.5"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="miolo topo-in">
+      <a class="marca" href="#/perfis" aria-label="CITi Perfis, ir para a lista de perfis">
+        <span class="marca-citi">CITi</span><span class="marca-nome">Perfis</span>
+      </a>
+      <div class="abas" role="tablist" aria-label="Seções">
+        <button class="aba" role="tab" id="aba-perfis" aria-controls="v-perfis" data-rota="perfis">Perfis</button>
+        <button class="aba" role="tab" id="aba-dashboard" aria-controls="v-dashboard" data-rota="dashboard">Dashboard</button>
+      </div>
+      <a class="btn pri" id="btn-importar" href="#/importar">
+        <svg class="ic" aria-hidden="true"><use href="#i-upload"/></svg>Importar planilha
+      </a>
+    </div>
+  </header>
+
+  <main id="conteudo" class="miolo pagina" tabindex="-1">
+
+    <!-- PERFIS -->
+    <section id="v-perfis" role="tabpanel" aria-labelledby="aba-perfis" hidden>
+      <div class="cabeca">
+        <h1>Perfis</h1>
+        <p class="contagem" id="contagem" role="status" aria-live="polite"></p>
+      </div>
+
+      <form class="barra" id="filtros" role="search" autocomplete="off">
+        <div class="campo campo-busca">
+          <label for="f-q">Buscar por nome</label>
+          <div class="com-icone">
+            <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+            <input class="ctl" id="f-q" type="search" placeholder="Ex.: Ana Souza">
+          </div>
+        </div>
+        <div class="campo">
+          <label for="f-area">Área</label>
+          <select class="ctl" id="f-area"><option value="">Todas as áreas</option></select>
+        </div>
+        <div class="campo">
+          <label for="f-tempo">Tempo no CITi</label>
+          <select class="ctl" id="f-tempo">
+            <option value="">Qualquer</option>
+            <option value="0-1">Menos de 1 ano</option>
+            <option value="1-2">1 a 2 anos</option>
+            <option value="2-3">2 a 3 anos</option>
+            <option value="3-4">3 a 4 anos</option>
+            <option value="4+">4 anos ou mais</option>
+            <option value="custom">Personalizado…</option>
+          </select>
+        </div>
+        <button class="btn" type="button" id="f-limpar" hidden>Limpar filtros</button>
+        <div class="campo-custom" id="f-custom" hidden>
+          <div class="campo">
+            <label for="f-de">De (anos)</label>
+            <input class="ctl" id="f-de" type="number" min="0" step="0.5" inputmode="decimal" placeholder="0">
+          </div>
+          <div class="campo">
+            <label for="f-ate">Até (anos, inclusive)</label>
+            <input class="ctl" id="f-ate" type="number" min="0" step="0.5" inputmode="decimal" placeholder="10">
+          </div>
+          <p class="dica-campo">Cada semestre no CITi conta meio ano: quem entrou em 2022.1 e estamos em 2026.2 tem 4,5 anos.</p>
+        </div>
+      </form>
+
+      <ul class="grade" id="grade" aria-label="Pessoas"></ul>
+      <div id="estado-perfis"></div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="v-dashboard" role="tabpanel" aria-labelledby="aba-dashboard" hidden>
+      <div class="cabeca">
+        <h1>Dashboard</h1>
+        <p class="contagem" id="dash-total"></p>
+      </div>
+
+      <form class="barra barra-grafico" id="novo-grafico">
+        <div class="campo">
+          <label for="g-por">Contar pessoas por</label>
+          <select class="ctl" id="g-por">
+            <option value="area">Área</option>
+            <option value="periodo">Período cursando</option>
+            <option value="cargo">Cargo</option>
+            <option value="tempo">Tempo no CITi</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="g-tipo">Tipo de gráfico</label>
+          <select class="ctl" id="g-tipo">
+            <option value="barras">Barras</option>
+            <option value="colunas">Colunas</option>
+            <option value="rosca">Rosca</option>
+          </select>
+        </div>
+        <button class="btn pri" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg>Adicionar gráfico</button>
+      </form>
+
+      <div class="paineis" id="paineis"></div>
+      <div id="estado-dash"></div>
+    </section>
+
+    <!-- IMPORTAR -->
+    <section id="v-importar" aria-labelledby="t-importar" hidden>
+      <div class="cabeca">
+        <h1 id="t-importar">Importar planilha</h1>
+      </div>
+      <div id="importar-corpo"></div>
+    </section>
+  </main>
+
+  <dialog class="perfil-dlg" id="perfil-dlg" aria-labelledby="dlg-nome"></dialog>
+  <div class="aviso" id="aviso" role="status" aria-live="polite" hidden></div>
+  <div class="dica" id="dica" role="tooltip" hidden></div>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>
