@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T14:52:01+00:00",
+  "title": "Design System: Perfis CITi",
+  "extensions": {
+    "colorMeta": {
+      "night": {
+        "role": "neutral",
+        "displayName": "Noite",
+        "canonical": "#030504",
+        "tonalRamp": [
+          "#212C26",
+          "#335443",
+          "#487961",
+          "#5E9D7E",
+          "#82B49B",
+          "#A6CAB8",
+          "#CBE0D5",
+          "#F0F4F2"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Superficie",
+        "canonical": "#0A100D",
+        "tonalRamp": [
+          "#212C26",
+          "#345343",
+          "#4A7761",
+          "#619B7E",
+          "#84B29B",
+          "#A8C8B8",
+          "#CBDFD5",
+          "#F0F4F2"
+        ]
+      },
+      "surface-recessed": {
+        "role": "neutral",
+        "displayName": "Superficie Rebaixada",
+        "canonical": "#07100C",
+        "tonalRamp": [
+          "#1D2F27",
+          "#295E46",
+          "#3B8665",
+          "#4DAF83",
+          "#74C29F",
+          "#9CD4BB",
+          "#C5E6D7",
+          "#EFF5F3"
+        ]
+      },
+      "surface-raised": {
+        "role": "neutral",
+        "displayName": "Superficie Elevada",
+        "canonical": "#0F1A14",
+        "tonalRamp": [
+          "#202C26",
+          "#315542",
+          "#477A5E",
+          "#5C9F7B",
+          "#80B698",
+          "#A5CBB6",
+          "#CAE0D4",
+          "#F0F4F2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Linha",
+        "canonical": "#24332B",
+        "tonalRamp": [
+          "#222A26",
+          "#384F43",
+          "#50715F",
+          "#68937C",
+          "#8AAC9A",
+          "#ACC4B7",
+          "#CEDCD5",
+          "#F1F4F2"
+        ]
+      },
+      "signal-green": {
+        "role": "primary",
+        "displayName": "Verde Sinal",
+        "canonical": "#50E078",
+        "tonalRamp": [
+          "#16361F",
+          "#14732E",
+          "#1DA443",
+          "#26D657",
+          "#55E17C",
+          "#86EAA2",
+          "#B8F2C8",
+          "#EDF8F0"
+        ]
+      },
+      "signal-green-hover": {
+        "role": "primary",
+        "displayName": "Verde Sinal Hover",
+        "canonical": "#6BEA8E",
+        "tonalRamp": [
+          "#15371F",
+          "#11762D",
+          "#18A940",
+          "#1FDC53",
+          "#50E679",
+          "#83EDA0",
+          "#B6F5C7",
+          "#EDF8F0"
+        ]
+      },
+      "on-signal": {
+        "role": "neutral",
+        "displayName": "Tinta Sobre Sinal",
+        "canonical": "#04140B",
+        "tonalRamp": [
+          "#173624",
+          "#16703E",
+          "#20A158",
+          "#2AD173",
+          "#58DE92",
+          "#89E7B2",
+          "#B9F1D2",
+          "#EDF7F2"
+        ]
+      },
+      "green-deep": {
+        "role": "primary",
+        "displayName": "Verde Fundo",
+        "canonical": "#3E6B52",
+        "tonalRamp": [
+          "#202C26",
+          "#315541",
+          "#477A5E",
+          "#5C9F7A",
+          "#80B598",
+          "#A5CBB6",
+          "#CAE0D4",
+          "#F0F4F2"
+        ]
+      },
+      "green-muted": {
+        "role": "primary",
+        "displayName": "Verde Apagado",
+        "canonical": "#2B7A43",
+        "tonalRamp": [
+          "#1B3122",
+          "#236437",
+          "#328F4E",
+          "#42BA66",
+          "#6BCB88",
+          "#96DAAB",
+          "#C1E9CD",
+          "#EFF6F1"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#F2F5F3",
+        "tonalRamp": [
+          "#232925",
+          "#3B4C40",
+          "#546D5C",
+          "#6D8E78",
+          "#8EA896",
+          "#AFC1B5",
+          "#D0DBD3",
+          "#F1F3F2"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Tinta Suave",
+        "canonical": "#E3EAE6",
+        "tonalRamp": [
+          "#232A26",
+          "#3A4D42",
+          "#536E5F",
+          "#6C907B",
+          "#8DA999",
+          "#AEC2B7",
+          "#CFDBD4",
+          "#F1F3F2"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Mudo",
+        "canonical": "#A9B5AF",
+        "tonalRamp": [
+          "#252826",
+          "#3E4843",
+          "#596861",
+          "#74877E",
+          "#93A29B",
+          "#B3BDB8",
+          "#D2D8D5",
+          "#F2F3F2"
+        ]
+      },
+      "dim": {
+        "role": "neutral",
+        "displayName": "Apagado",
+        "canonical": "#71877C",
+        "tonalRamp": [
+          "#242826",
+          "#3D4943",
+          "#586961",
+          "#73897E",
+          "#92A49B",
+          "#B2BEB8",
+          "#D1D9D5",
+          "#F2F3F2"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Erro",
+        "canonical": "#FF8C7A",
+        "tonalRamp": [
+          "#3D160F",
+          "#871200",
+          "#C11A00",
+          "#FB2200",
+          "#FF5237",
+          "#FF8471",
+          "#FFB7AB",
+          "#FAEDEB"
+        ]
+      },
+      "area-1": {
+        "role": "secondary",
+        "displayName": "Area 1",
+        "canonical": "#45B164",
+        "tonalRamp": [
+          "#1C3022",
+          "#266137",
+          "#368B4E",
+          "#47B566",
+          "#6FC788",
+          "#99D7AB",
+          "#C3E7CD",
+          "#EFF6F1"
+        ]
+      },
+      "area-2": {
+        "role": "secondary",
+        "displayName": "Area 2",
+        "canonical": "#A780E6",
+        "tonalRamp": [
+          "#231736",
+          "#391671",
+          "#5120A1",
+          "#6A29D2",
+          "#8B58DE",
+          "#AD88E8",
+          "#CEB9F1",
+          "#F1EDF7"
+        ]
+      },
+      "area-3": {
+        "role": "secondary",
+        "displayName": "Area 3",
+        "canonical": "#CD8800",
+        "tonalRamp": [
+          "#3D2E0F",
+          "#875900",
+          "#C18000",
+          "#FBA700",
+          "#FFBC37",
+          "#FFCF71",
+          "#FFE3AB",
+          "#FAF5EB"
+        ]
+      },
+      "area-4": {
+        "role": "secondary",
+        "displayName": "Area 4",
+        "canonical": "#1AA2EB",
+        "tonalRamp": [
+          "#132C3A",
+          "#0B547C",
+          "#1079B2",
+          "#149DE7",
+          "#47B4EF",
+          "#7CCAF4",
+          "#B2E0F8",
+          "#ECF4F9"
+        ]
+      },
+      "area-5": {
+        "role": "secondary",
+        "displayName": "Area 5",
+        "canonical": "#E66E68",
+        "tonalRamp": [
+          "#371716",
+          "#741813",
+          "#A6221B",
+          "#D82C24",
+          "#E35A53",
+          "#EB8A85",
+          "#F3BAB7",
+          "#F8EDED"
+        ]
+      },
+      "area-6": {
+        "role": "secondary",
+        "displayName": "Area 6",
+        "canonical": "#00B3B5",
+        "tonalRamp": [
+          "#0F3D3D",
+          "#008587",
+          "#00BFC1",
+          "#00F9FB",
+          "#37FDFF",
+          "#71FDFF",
+          "#ABFEFF",
+          "#EBFAFA"
+        ]
+      },
+      "area-7": {
+        "role": "secondary",
+        "displayName": "Area 7",
+        "canonical": "#96A212",
+        "tonalRamp": [
+          "#363914",
+          "#70790D",
+          "#A1AE13",
+          "#D1E219",
+          "#DEEB4B",
+          "#E7F17F",
+          "#F1F7B4",
+          "#F7F8EC"
+        ]
+      },
+      "area-8": {
+        "role": "secondary",
+        "displayName": "Area 8",
+        "canonical": "#D76FAD",
+        "tonalRamp": [
+          "#331929",
+          "#691D4B",
+          "#972A6B",
+          "#C5378B",
+          "#D362A6",
+          "#E090C0",
+          "#EDBDDA",
+          "#F7EEF3"
+        ]
+      },
+      "ramp-1": {
+        "role": "tertiary",
+        "displayName": "Ramp 1",
+        "canonical": "#50E078",
+        "tonalRamp": [
+          "#16361F",
+          "#14732E",
+          "#1DA443",
+          "#26D657",
+          "#55E17C",
+          "#86EAA2",
+          "#B8F2C8",
+          "#EDF8F0"
+        ]
+      },
+      "ramp-2": {
+        "role": "tertiary",
+        "displayName": "Ramp 2",
+        "canonical": "#E3EAE6",
+        "tonalRamp": [
+          "#232A26",
+          "#3A4D42",
+          "#536E5F",
+          "#6C907B",
+          "#8DA999",
+          "#AEC2B7",
+          "#CFDBD4",
+          "#F1F3F2"
+        ]
+      },
+      "ramp-3": {
+        "role": "tertiary",
+        "displayName": "Ramp 3",
+        "canonical": "#A9B5AF",
+        "tonalRamp": [
+          "#252826",
+          "#3E4843",
+          "#596861",
+          "#74877E",
+          "#93A29B",
+          "#B3BDB8",
+          "#D2D8D5",
+          "#F2F3F2"
+        ]
+      },
+      "ramp-4": {
+        "role": "tertiary",
+        "displayName": "Ramp 4",
+        "canonical": "#7F948A",
+        "tonalRamp": [
+          "#242826",
+          "#3D4944",
+          "#586961",
+          "#72897E",
+          "#92A49B",
+          "#B2BEB8",
+          "#D1D9D5",
+          "#F2F3F2"
+        ]
+      },
+      "ramp-5": {
+        "role": "tertiary",
+        "displayName": "Ramp 5",
+        "canonical": "#5A7466",
+        "tonalRamp": [
+          "#232926",
+          "#3B4C43",
+          "#546D60",
+          "#6E8E7C",
+          "#8EA79A",
+          "#AFC1B7",
+          "#D0DAD5",
+          "#F1F3F2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Titulo de pagina e nome no perfil."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "h2."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nome no card, h3."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido em Open Sans."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Rotulos, chips, abas, cabecalhos de tabela."
+      },
+      "numeric": {
+        "displayName": "Numeric",
+        "purpose": "Numeros tabulares em JetBrains Mono."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog",
+        "value": "0 30px 80px rgba(0,0,0,.6)",
+        "purpose": "Modal do perfil."
+      },
+      {
+        "name": "floating",
+        "value": "0 8px 24px rgba(0,0,0,.5)",
+        "purpose": "Tooltip de grafico (aviso: 0 12px 32px rgba(0,0,0,.5))."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2,.7,.2,1)",
+        "purpose": "Entrada de dialogo, hover de card, crescimento de barras (.5s)."
+      },
+      {
+        "name": "state",
+        "value": ".2s",
+        "purpose": "Cor e borda em hover; reduced-motion zera as duracoes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "860px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acao primaria em verde sinal.",
+      "html": "<button class=\"ds-btn-pri\">Importar planilha</button>",
+      "css": ".ds-btn-pri{font:600 .9375rem/1 Poppins,Arial,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #50E078;background:#50E078;color:#04140B;cursor:pointer;transition:background .2s,border-color .2s}.ds-btn-pri:hover{background:#6BEA8E;border-color:#6BEA8E}.ds-btn-pri:focus-visible{outline:3px solid var(--g,#50E078);outline-offset:2px;}.ds-btn-pri:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Acao secundaria em superficie com linha.",
+      "html": "<button class=\"ds-btn-sec\">Limpar filtros</button>",
+      "css": ".ds-btn-sec{font:600 .9375rem/1 Poppins,Arial,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #24332B;background:#0A100D;color:#F2F5F3;cursor:pointer;transition:border-color .2s,background .2s}.ds-btn-sec:hover{border-color:#3E6B52;background:#0F1A14}.ds-btn-sec:focus-visible{outline:3px solid var(--g,#50E078);outline-offset:2px;}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Campo de 44px com rotulo visivel.",
+      "html": "<label class=\"ds-lbl\" for=\"ds-q\">Buscar por nome</label><input class=\"ds-in\" id=\"ds-q\" type=\"search\" placeholder=\"Ex.: Ana Souza\">",
+      "css": ".ds-lbl{display:block;font:500 .8125rem Poppins,Arial,sans-serif;color:#A9B5AF;margin-bottom:6px}.ds-in{width:100%;height:44px;padding:0 14px;background:#0A100D;color:#F2F5F3;font:inherit;border:1.5px solid #24332B;border-radius:12px;transition:border-color .2s}.ds-in::placeholder{color:#71877C}.ds-in:hover{border-color:#3E6B52}.ds-in:focus-visible{outline:3px solid var(--g,#50E078);outline-offset:2px;}"
+    },
+    {
+      "name": "Tab",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Aba do topo; ativa com sublinhado verde.",
+      "html": "<div class=\"ds-abas\"><button class=\"ds-aba\" aria-selected=\"true\">Perfis</button><button class=\"ds-aba\" aria-selected=\"false\">Dashboard</button></div>",
+      "css": ".ds-abas{display:flex;gap:24px;height:56px;border-bottom:1.5px solid #24332B}.ds-aba{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1.5px;padding:0 2px;cursor:pointer;color:#A9B5AF;font:500 1rem Poppins,Arial,sans-serif;transition:color .2s,border-color .2s}.ds-aba:hover{color:#F2F5F3}.ds-aba[aria-selected=true]{color:#F2F5F3;border-bottom-color:#50E078}.ds-aba:focus-visible{outline:3px solid var(--g,#50E078);outline-offset:2px;outline-offset:-4px;border-radius:8px}"
+    },
+    {
+      "name": "Team Cell",
+      "kind": "custom",
+      "refersTo": "team-cell",
+      "description": "Iniciais como simbolo, semestre como numero atomico, cor por area.",
+      "html": "<div class=\"ds-cel\" style=\"--area:#A780E6\"><span class=\"ds-n\">2022.2</span><span class=\"ds-sim\">AS</span></div>",
+      "css": ".ds-cel{position:relative;display:grid;place-items:center;width:72px;height:72px;border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--area) 16%,#07100C);border:1.5px solid var(--area)}.ds-sim{font:600 1.625rem/1 Poppins,Arial,sans-serif;letter-spacing:-.02em;color:#F2F5F3;padding-top:6px}.ds-n{position:absolute;top:6px;left:8px;font:500 .6875rem/1 'JetBrains Mono',ui-monospace,monospace;color:#E3EAE6;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Profile Card",
+      "kind": "card",
+      "refersTo": "profile-card",
+      "description": "Card de pessoa: celula, nome, cargo, area e tempo.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-cel\" style=\"--area:#A780E6\"><span class=\"ds-n\">22.2</span><span class=\"ds-sim\">AS</span></div><div><div class=\"ds-nome\">Ana Souza</div><div class=\"ds-cargo\">Desenvolvedora</div><div class=\"ds-chip\">Tecnologia</div></div></div>",
+      "css": ".ds-card{display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:center;padding:16px;background:#0A100D;border:1.5px solid #24332B;border-radius:18px;transition:border-color .2s,background .2s,transform .2s}.ds-card:hover{border-color:#3E6B52;background:#0F1A14;transform:translateY(-2px)}.ds-cel{position:relative;display:grid;place-items:center;width:72px;height:72px;border-radius:14px;background:color-mix(in srgb,var(--area) 16%,#07100C);border:1.5px solid var(--area)}.ds-sim{font:600 1.625rem/1 Poppins,sans-serif;color:#F2F5F3;padding-top:6px}.ds-n{position:absolute;top:6px;left:8px;font:500 .6875rem/1 'JetBrains Mono',monospace;color:#E3EAE6}.ds-nome{font:600 1.0625rem/1.25 Poppins,sans-serif;color:#F2F5F3}.ds-cargo{color:#A9B5AF;font-size:.9375rem;margin-top:2px}.ds-chip{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font:500 .8125rem/1.2 Poppins,sans-serif;color:#E3EAE6}.ds-chip::before{content:'';width:9px;height:9px;border-radius:50%;background:#A780E6}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "chip",
+      "refersTo": "chart-panel",
+      "description": "Alternador de pilula usado nas ferramentas do grafico.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Barras</button><button aria-pressed=\"false\">Rosca</button></div>",
+      "css": ".ds-seg{display:inline-flex;border:1.5px solid #24332B;border-radius:999px;padding:2px}.ds-seg button{border:0;background:none;color:#A9B5AF;font:500 .75rem Poppins,sans-serif;padding:0 12px;height:28px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}.ds-seg button:hover{color:#F2F5F3}.ds-seg button[aria-pressed=true]{background:#50E078;color:#04140B}.ds-seg button:focus-visible{outline:3px solid var(--g,#50E078);outline-offset:2px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Bancada do CITi",
+    "overview": "Uma ferramenta de trabalho vestida de CITi night. A identidade entra como paleta, tipo e densidade; a navegação e os controles ficam padrão e legíveis (abas, busca, selects, grade de cards, modal). A marca é texto: \"CITi\" em Poppins 700 ao lado de \"Perfis\". O logo oficial não está no projeto e não é desenhado.\n\nO fundo é preto-verde quase puro, as superfícies sobem em degraus mínimos de verde escuro e as linhas de 1,5px fazem o trabalho que sombras fariam. Um halo verde difuso no canto inferior direito da página ecoa o fundo de conteúdo da marca. O verde #50E078 é o sinal: ação primária, aba ativa, foco e o dado em destaque.\n\nO gesto próprio é a célula da tabela periódica do time: iniciais como símbolo, semestre de entrada como número atômico, cor por área.",
+    "keyCharacteristics": [
+      "Escuro por identidade, não por moda: toda superfície é derivada de #030504.",
+      "Verde só como sinal; cores de área só para área.",
+      "Pílulas para ações, 12px para campos, 18px para cards.",
+      "Linhas de 1,5px em vez de sombras para estrutura.",
+      "Números em JetBrains Mono tabular, texto em Open Sans, títulos e rótulos em Poppins."
+    ],
+    "rules": [
+      {
+        "name": "The Area Color Rule",
+        "body": "As oito cores de área só significam área. Cargo, período e tempo usam a rampa de verde e cinzas; barras e colunas de magnitude usam verde sinal no maior valor e Verde Apagado nos demais.",
+        "section": "colors"
+      },
+      {
+        "name": "The Green Is Signal Rule",
+        "body": "O verde #50E078 marca o que é acionável ou selecionado. Não é decoração de superfície.",
+        "section": "colors"
+      },
+      {
+        "name": "The Not Color Alone Rule",
+        "body": "Cor nunca carrega sozinha: toda série tem rótulo, valor e versão em tabela.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Is For Numbers Rule",
+        "body": "JetBrains Mono nunca é usada em texto corrido nem em títulos.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Rótulos e cabeçalhos ficam em caixa normal; a hierarquia vem de peso, tamanho e cor.",
+        "section": "typography"
+      },
+      {
+        "name": "The Line Before Shadow Rule",
+        "body": "Cards, campos e painéis em repouso não têm sombra. Hover em card muda a borda para verde fundo, clareia a superfície e sobe 2px.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** derivar toda superfície da escala #030504, #07100C, #0A100D, #0F1A14 e toda divisória de #24332B a 1,5px.",
+      "**Do** usar #04140B como texto sobre Verde Sinal.",
+      "**Do** manter o anel de foco de 3px em Verde Sinal em todo controle.",
+      "**Do** mostrar números tabulares em JetBrains Mono.",
+      "**Do** manter cores e tipografia como tokens no bloco `:root` para a marca poder ser trocada em um lugar."
+    ],
+    "donts": [
+      "**Don't** desenhar ou aproximar o logo do CITi; a marca é o texto \"CITi Perfis\" até o arquivo oficial existir.",
+      "**Don't** usar as cores de área para categorias que não são área.",
+      "**Don't** usar Verde Sinal como preenchimento decorativo de superfície.",
+      "**Don't** transmitir informação só por cor; acompanhe de rótulo, valor ou tabela.",
+      "**Don't** usar o painel admin cinza e neutro como referência: o produto é CITi night, não um template."
+    ]
+  }
+}
