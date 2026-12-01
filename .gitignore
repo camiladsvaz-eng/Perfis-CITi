@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.env
+.venv/
+.pytest_cache/
+
+# Dados reais de pessoas não vão para o git
+data/*
+!data/.gitkeep
+*.db
